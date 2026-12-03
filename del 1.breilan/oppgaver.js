@@ -68,7 +68,8 @@ console.log(infoElement);
 //
 // Sjekk: Overskriften viser «BreiLAN», og under står teksten om LAN-partyet.
 
-
+tittel.textContent = navn;
+infoElement.textContent = info;
 
 
 // ---------- Oppgave 3: Endre utseende ----------
