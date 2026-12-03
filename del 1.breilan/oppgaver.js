@@ -118,7 +118,18 @@ const fargeKnapp = document.getElementById("fargeKnapp");
 // Tips: Lag en liste med farger og en som teller når du går til neste farge. 
 // Sjekk: Tittelen bytter farge når du klikker.
 
-
+const farge_array = ["#ff0000", "#00ff00", "#0000ff"];
+let farge_index = 0;
+const fargeKnapp = document.getElementById("fargeKnapp");
+fargeKnapp.addEventListener("click", function () {
+    tittel.style.color = farge_array[farge_index];
+    farge_index++;
+    //  %= er det samme som å skrive
+    // if (farge_index = farge_array.length) {farge_index = 0;}
+    // bare med en mattematisk opperasjon
+    farge_index %= farge_array.length;
+    }
+);
 
 
 // ---------- Oppgave 6: Telle klikk ----------
