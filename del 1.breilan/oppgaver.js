@@ -101,12 +101,12 @@ infoElement.style.backgroundColor = "#ff0000"
 // Fjern // foran eksempelet og klikk på «Bytt farge».
 //
 // Sjekk: Konsollen viser «Du klikket på knappen!» ved hvert klikk.
+
 const fargeKnapp = document.getElementById("fargeKnapp");
  fargeKnapp.addEventListener("click", function () {
    console.log("Du klikket på knappen!");
     }
 );
-
 
 // ---------- Oppgave 5: Klikk som endrer siden ----------
 // Her setter du sammen oppgave 3 og 4.
@@ -120,7 +120,6 @@ const fargeKnapp = document.getElementById("fargeKnapp");
 
 const farge_array = ["#ff0000", "#00ff00", "#0000ff"];
 let farge_index = 0;
-const fargeKnapp = document.getElementById("fargeKnapp");
 fargeKnapp.addEventListener("click", function () {
     tittel.style.color = farge_array[farge_index];
     farge_index++;
@@ -147,7 +146,14 @@ fargeKnapp.addEventListener("click", function () {
 // b) Når kommerKnapp klikkes, skal antall øke med 1 og vises i antallDeltakere.
 //
 // Sjekk: Tre klikk gir «3 har sagt at de kommer.»
-
+const kommerKnapp = document.getElementById("kommerKnapp");
+const antallDeltakere_element = document.getElementById("antallDeltakere");
+let antall_som_kommer = 0;
+kommerKnapp.addEventListener("click", function () {
+    antall_som_kommer++;
+    antallDeltakere_element.textContent = antall_som_kommer;
+    }
+);
 
 
 // ---------- Oppgave 7: Lese det brukeren skriver ----------
