@@ -82,6 +82,8 @@ console.log(infoElement);
 // a) Gi tittel en farge.
 // b) Gi infoElement en bakgrunnsfarge.
 
+tittel.style.color = "#0000ff"
+infoElement.style.backgroundColor = "#ff0000"
 
 
 // ---------- Oppgave 4: Reagere på et klikk ----------
