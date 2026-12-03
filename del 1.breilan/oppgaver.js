@@ -101,6 +101,11 @@ infoElement.style.backgroundColor = "#ff0000"
 // Fjern // foran eksempelet og klikk på «Bytt farge».
 //
 // Sjekk: Konsollen viser «Du klikket på knappen!» ved hvert klikk.
+const fargeKnapp = document.getElementById("fargeKnapp");
+ fargeKnapp.addEventListener("click", function () {
+   console.log("Du klikket på knappen!");
+    }
+);
 
 
 // ---------- Oppgave 5: Klikk som endrer siden ----------
