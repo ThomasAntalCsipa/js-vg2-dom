@@ -215,17 +215,17 @@ hilsKnapp.addEventListener("click", function() {
 // b) Legg til «Minecraft» i lista, som i eksempelet.
 // c) Legg til «Rocket League» på samme måte.
 
-const spillListe = document.getElementById("spill");
-const mc = document.createElement("li");
-mc.id = "spillListeElementMC"
-mc.textContent = "Minecraft";
+//const spillListe = document.getElementById("spill");
+//const mc = document.createElement("li");
+//mc.id = "spillListeElementMC"
+//mc.textContent = "Minecraft";
 //console.log(mc);
-spillListe.appendChild(mc);
-const rl = document.createElement("li");
-rl.id = "spillListeElementRL"
-rl.textContent = "Rocket League";
+//spillListe.appendChild(mc);
+//const rl = document.createElement("li");
+//rl.id = "spillListeElementRL"
+//rl.textContent = "Rocket League";
 //console.log(rl);
-spillListe.appendChild(rl);
+//spillListe.appendChild(rl);
 
 
 // ---------- Oppgave 10: Lister med en løkke ----------
@@ -245,4 +245,12 @@ spillListe.appendChild(rl);
 //
 // Sjekk: Siden viser fem spill, fire lag og «4 lag er påmeldt».
 
-
+const spillListe = document.getElementById("spill");
+for (let i = 0; i < spill.length; i++) {
+    const _spill = document.createElement("li");
+    _spill.id = spill[i];
+    _spill.textContent = spill[i];
+    spillListe.appendChild(_spill);
+}
+const antallLag = document.getElementById("antallLag");
+antallLag.textContent = `${lag.length} lag er påmeldt`;
