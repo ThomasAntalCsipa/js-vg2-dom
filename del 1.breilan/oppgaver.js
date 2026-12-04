@@ -177,7 +177,7 @@ hilsKnapp.addEventListener("click", function() {
     if (innhold) {
         hilsen.textContent = `Velkommen til BreiLAN, ${innhold}!`;
     } else {
-        hilsen.textContent = "Skriv navnet ditt først."
+        hilsen.textContent = "Skriv navnet ditt først.";
     }
 }
 )
@@ -215,7 +215,17 @@ hilsKnapp.addEventListener("click", function() {
 // b) Legg til «Minecraft» i lista, som i eksempelet.
 // c) Legg til «Rocket League» på samme måte.
 
-
+const spillListe = document.getElementById("spill");
+const mc = document.createElement("li");
+mc.id = "spillListeElementMC"
+mc.textContent = "Minecraft";
+//console.log(mc);
+spillListe.appendChild(mc);
+const rl = document.createElement("li");
+rl.id = "spillListeElementRL"
+rl.textContent = "Rocket League";
+//console.log(rl);
+spillListe.appendChild(rl);
 
 
 // ---------- Oppgave 10: Lister med en løkke ----------
