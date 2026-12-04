@@ -105,7 +105,7 @@ infoElement.style.backgroundColor = "#ff0000"
 const fargeKnapp = document.getElementById("fargeKnapp");
  fargeKnapp.addEventListener("click", function () {
    console.log("Du klikket på knappen!");
-    }
+}
 );
 
 // ---------- Oppgave 5: Klikk som endrer siden ----------
@@ -127,7 +127,7 @@ fargeKnapp.addEventListener("click", function () {
     // if (farge_index = farge_array.length) {farge_index = 0;}
     // bare med en mattematisk opperasjon
     farge_index %= farge_array.length;
-    }
+}
 );
 
 
@@ -152,7 +152,7 @@ let antall_som_kommer = 0;
 kommerKnapp.addEventListener("click", function () {
     antall_som_kommer++;
     antallDeltakere_element.textContent = antall_som_kommer;
-    }
+}
 );
 
 
@@ -169,6 +169,16 @@ kommerKnapp.addEventListener("click", function () {
 // c) Vis «Velkommen til BreiLAN, Sara!» i hilsen, med navnet brukeren skrev.
 //    Hint: "Velkommen til BreiLAN, " + navnFelt.value + "!"
 
+const navnFelt = document.getElementById("navnFelt");
+const hilsKnapp = document.getElementById("hilsKnapp");
+const hilsen = document.getElementById("hilsen");
+hilsKnapp.addEventListener("click", function() {
+    let innhold = navnFelt.value;
+    if (innhold) {
+        hilsen.textContent = `Velkommen til BreiLAN, ${innhold}!`;
+    }
+}
+)
 
 
 // ---------- Oppgave 8: Sjekk det brukeren skriver ----------
