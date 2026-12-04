@@ -176,6 +176,8 @@ hilsKnapp.addEventListener("click", function() {
     let innhold = navnFelt.value;
     if (innhold) {
         hilsen.textContent = `Velkommen til BreiLAN, ${innhold}!`;
+    } else {
+        hilsen.textContent = "Skriv navnet ditt først."
     }
 }
 )
