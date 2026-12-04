@@ -53,6 +53,10 @@ function oppdaterSkjerm() {
 let meldingType = null;
 const lærlign = "lærling";
 const ovn = "ovn";
+const kommentar20 = "kommentar20";
+const kommentar100 = "kommentar100";
+let harPasert20 = false;
+let harPasert100 = false;
 function lagBolle () {
   boller++
   console.log(`\n${meldingType}`);
@@ -61,6 +65,28 @@ function lagBolle () {
     melding.textContent = "";
   } else if (meldingType == ovn && boller >= ovnPris) {
     melding.textContent = "";
+  }
+  if (boller >= 20 && !harPasert20) {
+    harPasert20 = true;
+    melding.textContent = "30 boller til så kan du kjøpe en ovn!";
+    meldingType = kommentar20;
+    setTimeout(function() {
+      if (meldingType === kommentar20){
+        melding.textContent = "";
+      }
+    }, 2000 
+    );
+  }
+  if (boller >= 100 && !harPasert100) {
+    harPasert100 = true;
+    melding.textContent = "Nå blir det fest!";
+    meldingType = kommentar100;
+    setTimeout(function() {
+      if (meldingType === kommentar100){
+        melding.textContent = "";
+      }
+    }, 2000 
+    );
   }
   oppdaterSkjerm();
 }
