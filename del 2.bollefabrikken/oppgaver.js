@@ -50,9 +50,23 @@ function oppdaterSkjerm() {
 //
 // Sjekk: Tallet under bollen øker ved hvert klikk.
 
-bolleKnapp.addEventListener("click", function () {
-  boller++;
+let meldingType = null;
+const lærlign = "lærling";
+const ovn = "ovn";
+function lagBolle () {
+  boller++
+  console.log(`\n${meldingType}`);
+  console.log(meldingType == lærlign);
+  if (meldingType == lærlign && boller >= bakerPris) {
+    melding.textContent = "";
+  } else if (meldingType == ovn && boller >= ovnPris) {
+    melding.textContent = "";
+  }
   oppdaterSkjerm();
+}
+
+bolleKnapp.addEventListener("click", function () {
+  lagBolle();
 }
 );
 
@@ -74,19 +88,15 @@ bolleKnapp.addEventListener("click", function () {
 // b) Vis «Du har ikke nok boller.» i melding når spilleren har for få boller.
 //
 // Sjekk: Med 12 boller kan du kjøpe én baker og har 2 boller igjen.
-bolleKnapp.addEventListener("click", function () {
-  if (boller >= bakerPris) {
-    melding.textContent = "";
-  }
-}
-);
 
 kjopBakerKnapp.addEventListener("click", function () {
   if (boller >= bakerPris) {
     boller -= bakerPris;
     bakere++;
+    melding.textContent = "";
     oppdaterSkjerm();
   } else {
+    meldingType = lærlign;
     melding.textContent = "Du har ikke nok boller";
   }
 }
@@ -108,7 +118,8 @@ kjopBakerKnapp.addEventListener("click", function () {
 // Sjekk: Kjøp en baker og vent. Tallet øker med 1 hvert sekund.
 
 setInterval(function () {
-  boller = boller + regnPerSekund();
+  boller += regnPerSekund() - 1;
+  lagBolle();
   oppdaterSkjerm();
 }, 1000);
 
@@ -121,9 +132,18 @@ setInterval(function () {
 // a) Gjør som i oppgave 2, men med kjopOvnKnapp, ovnPris og ovner.
 //
 // Sjekk: 2 bakere og 1 ovn gir 7 boller per sekund.
-
-
-
+kjopOvnKnapp.addEventListener("click", function () {
+  if (boller >= ovnPris) {
+    boller -= ovnPris;
+    ovner++;
+    melding.textContent = "";
+    oppdaterSkjerm();
+  } else {
+    meldingType = ovn;
+    melding.textContent = "Du har ikke nok boller";
+  }
+}
+);
 
 // ---------- Oppgave 5: Meldinger og eget preg ----------
 // Oppgaver:
