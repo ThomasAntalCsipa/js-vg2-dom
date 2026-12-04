@@ -54,7 +54,7 @@ bolleKnapp.addEventListener("click", function () {
   boller++;
   oppdaterSkjerm();
 }
-)
+);
 
 
 // ---------- Oppgave 2: Kjøp en bakerlærling ----------
@@ -74,8 +74,23 @@ bolleKnapp.addEventListener("click", function () {
 // b) Vis «Du har ikke nok boller.» i melding når spilleren har for få boller.
 //
 // Sjekk: Med 12 boller kan du kjøpe én baker og har 2 boller igjen.
+bolleKnapp.addEventListener("click", function () {
+  if (boller >= bakerPris) {
+    melding.textContent = "";
+  }
+}
+);
 
-
+kjopBakerKnapp.addEventListener("click", function () {
+  if (boller >= bakerPris) {
+    boller -= bakerPris;
+    bakere++;
+    oppdaterSkjerm();
+  } else {
+    melding.textContent = "Du har ikke nok boller";
+  }
+}
+);
 
 
 // ---------- Oppgave 3: Bakerne jobber for deg ----------
