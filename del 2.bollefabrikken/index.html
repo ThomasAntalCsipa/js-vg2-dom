@@ -3,28 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bollefabrikken på Breivang VGS</title>
+  <title>Zlam clicker</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1 id="tittel">Bollefabrikken på Breivang VGS</h1>
-
+  <h1 id="tittel">Beat clicker</h1>
   <main>
+    <audio id="da_beat" src="./music/SKYWALKER.mp3" loop autoplay ></audio>
+
     <section class="spill">
-      <button id="bolle" aria-label="Bak en bolle">Bak!</button>
-      <p id="antall">0 boller</p>
-      <p id="perSekund">0 boller per sekund</p>
-      <p id="melding" aria-live="polite"></p>
+      <button id="sign" aria-label="Bake a sign">
+        <img class="button_img" src="./art/triangels.png" alt="three trianels made out of one line">
+      </button>
+      <p id="message" aria-live="polite"></p>
+      <p id="amount">Signs: 0</p>
+      <p id="streak_maks_value"> Maximum streak: 1</p>
+      <p id="timing">Timing</p>
+      <p id="streak">Streak: 0</p>
     </section>
 
     <section class="butikk">
-      <h2>Butikk</h2>
+      <h2>Back Street Shop</h2>
 
-      <button id="kjopBaker">Kjøp bakerlærling (10 boller)</button>
-      <p>Bakerlærlinger: <span id="antallBakere">0</span> (lager 1 bolle per sekund)</p>
+      <button id="buy_maks_streak">Make your maks streak higher<br>(50 signs)</button>
 
-      <button id="kjopOvn">Kjøp steinovn (50 boller)</button>
-      <p>Steinovner: <span id="antallOvner">0</span> (lager 5 boller per sekund)</p>
+      <button id="buy_ekspensive_stuff">Buy ekspensive stuff<br>(0 signs)</button>
+    </section>
+    <section class="info">
+      <h2>Info</h2>
+      <button id="rewards">Rewards</button>
+      <button id="?">Credits</button>
     </section>
   </main>
 
