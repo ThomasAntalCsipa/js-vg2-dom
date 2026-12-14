@@ -128,10 +128,10 @@ html_shop_expensive_buy.addEventListener("click", function() {
     html_message.textContent = `Your to poor man, ${expensive_price - signs} signs too go`;
   }
   if (expensive_stuff = 8) {
-    html_message.textContent = "Ok ok, I get it, your rich"
+    html_message.textContent = "Ok ok, I get it, your rich (you have won)"
   }
   if (expensive_stuff > 9) {
-    html_message.textContent = "You don't get anything out of continuing this path man"
+    html_message.textContent = "You don't get anything out of continuing this path man (you have won)"
   }
 });
 
